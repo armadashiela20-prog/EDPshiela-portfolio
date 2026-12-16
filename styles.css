@@ -1,0 +1,789 @@
+/* =================================
+   GENERAL SETTINGS
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #c5e4f2;
+}
+
+/* =================================
+   BEDROOM BACKGROUND
+================================= */
+.bedroom {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 500px;
+    background-image: url("images/bedroom.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+/* WELCOME MESSAGE */
+.welcome {
+    position: absolute;
+    top: 4%;
+    right: 3%;
+    width: 43%;
+
+    text-align: center;
+    color: #173b60;
+
+    text-shadow: 0 2px 5px white;
+    z-index: 2;
+}
+
+.welcome h1 {
+    font-size: clamp(18px, 3vw, 38px);
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: clamp(11px, 1.5vw, 18px);
+    margin-bottom: 8px;
+}
+
+.welcome span {
+    font-size: 13px;
+}
+
+
+/* CLICKABLE WALL PORTRAIT - ABOUT ME */
+.portrait-link {
+    position: absolute;
+    top: 2.2%;
+    left: 18.3%;
+    width: 31.6%;
+    height: 31.4%;
+    display: block;
+    z-index: 5;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.portrait-link:hover {
+    outline: 4px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 0 25px #b9e5ff;
+    transform: scale(1.02);
+}
+
+.portrait-link:focus-visible {
+    outline: 4px solid #ffffff;
+}
+
+/* CLICKABLE BOOK - PORTFOLIO */
+.book-link {
+    position: absolute;
+    top: 46%;
+    left: 78%;
+    width: 14%;
+    height: 9%;
+    display: block;
+    z-index: 10;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.book-link:hover {
+    outline: 3px solid white;
+    box-shadow: 0 0 15px #b9e5ff;
+}
+
+.book-link:focus-visible {
+    outline: 3px solid white;
+}
+
+/* CLICKABLE LAMP - CONTACT */
+.lamp-link {
+    position: absolute;
+    top: 37%;
+    left: 4%;
+    width: 13%;
+    height: 14%;
+    display: block;
+    z-index: 10;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.lamp-link:hover {
+    outline: 3px solid white;
+    box-shadow: 0 0 20px #b9e5ff;
+}
+
+.lamp-link:focus-visible {
+    outline: 3px solid white;
+}
+
+/* CLICKABLE STITCH ON BED - SKILLS */
+.stitch-skills-link {
+    position: absolute;
+    top: 41%;
+    left: 33%;
+    width: 15%;
+    height: 17%;
+    display: block;
+    z-index: 10;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.stitch-skills-link:hover {
+    outline: 3px dashed rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 18px #b9e5ff;
+}
+
+.stitch-skills-link:focus-visible {
+    outline: 3px solid white;
+}
+
+/* BEDROOM FOOTER */
+.bedroom footer {
+    position: absolute;
+    bottom: 12px;
+    right: 18px;
+    color: #254966;
+    font-size: 14px;
+    text-shadow: 0 1px 5px white;
+}
+
+/* =================================
+   ABOUT ME PAGE - STITCH THEME
+================================= */
+.about-page {
+    min-height: 100vh;
+    padding: 0;
+    background: linear-gradient(135deg, #c9edff, #b9caff, #d9c5ff);
+    color: #243d70;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* NAVIGATION */
+.about-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(210, 239, 255, 0.95);
+    box-shadow: 0 3px 15px rgba(40, 100, 170, 0.15);
+}
+
+.about-nav h2 {
+    color: #287dbb;
+    font-size: 22px;
+}
+
+.about-nav a {
+    text-decoration: none;
+    color: #51439a;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.about-wrapper {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* INTRODUCTION */
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 55px;
+    background: linear-gradient(120deg, #75c9f5, #a9cfff, #c7adf5);
+    border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(40, 100, 170, 0.18);
+}
+
+.about-intro {
+    flex: 1;
+}
+
+.about-label {
+    color: #354d91;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.about-intro h1 {
+    font-size: 48px;
+    margin: 12px 0;
+    color: #243d70;
+}
+
+.about-intro h1 span {
+    color: #6846b5;
+}
+
+.about-intro p {
+    line-height: 1.8;
+}
+
+.about-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    border-radius: 25px;
+    background: #287dbb;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-button:hover {
+    background: #51439a;
+    transform: translateY(-3px);
+}
+
+/* PROFILE PHOTO */
+.about-photo {
+    width: 240px;
+    height: 280px;
+    padding: 9px;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(36, 61, 112, 0.2);
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 19px;
+}
+
+/* SECTIONS */
+.about-section {
+    margin-top: 55px;
+}
+
+.about-section h2,
+.goal-section h2 {
+    color: #315b9c;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #586f9e;
+    margin-bottom: 22px;
+}
+
+/* INFORMATION CARDS */
+.about-card {
+    background: linear-gradient(135deg, #effaff, #e8e1ff);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(40, 100, 170, 0.13);
+    line-height: 1.8;
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(81, 67, 154, 0.2);
+}
+
+.about-card p {
+    color: #405477;
+    margin-bottom: 12px;
+}
+
+/* EDUCATION */
+.education-card,
+.achievement-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.education-icon,
+.achievement-card span {
+    font-size: 40px;
+    flex-shrink: 0;
+}
+
+.education-card h3,
+.achievement-card h3 {
+    color: #315b9c;
+    margin-bottom: 8px;
+}
+
+/* COMPACT EDUCATION CARDS */
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+.education-list .education-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 18px;
+    margin: 0;
+    min-height: unset;
+    border-radius: 15px;
+}
+
+.education-list .education-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.education-list .education-card h3 {
+    font-size: 16px;
+    margin: 0 0 4px;
+}
+
+.education-list .education-card h4 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.education-list .education-card p {
+    font-size: 12px;
+    margin: 4px 0 0;
+}
+
+/* SKILLS AND HOBBIES ON ABOUT PAGE */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.skill-card span {
+    font-size: 35px;
+}
+
+.skill-card h3,
+.hobby-card h3 {
+    color: #51439a;
+    margin-bottom: 8px;
+}
+
+/* HOBBY STITCH PICTURES */
+.stitch-hobby-picture {
+    width: 110px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* ACHIEVEMENT PICTURE */
+.stitch-award-picture {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.achievement-card {
+    align-items: center;
+}
+
+/* PERSONAL GOAL */
+.goal-section {
+    margin-top: 55px;
+    padding: 40px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #8ed4fa, #b9caff, #d4baff);
+    text-align: center;
+    line-height: 1.8;
+}
+
+.goal-icon {
+    font-size: 40px;
+}
+
+.goal-section p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+.goal-section h3 {
+    color: #51439a;
+    margin-top: 20px;
+}
+
+/* ABOUT PAGE FOOTER */
+.about-footer {
+    position: static;
+    margin-top: 60px;
+    padding: 25px;
+    text-align: center;
+    background: #243d70;
+    color: white;
+    font-size: 14px;
+    text-shadow: none;
+}
+
+/* =================================
+   SKILLS PAGE - FOUR-COLOR STITCH THEME
+================================= */
+body.skills-page {
+    margin: 0;
+    padding: 25px 4%;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 8% 12%, rgba(116, 215, 245, 0.95) 0%, transparent 38%),
+        radial-gradient(ellipse at 92% 12%, rgba(190, 165, 255, 0.90) 0%, transparent 40%),
+        radial-gradient(ellipse at 8% 92%, rgba(255, 177, 207, 0.88) 0%, transparent 40%),
+        radial-gradient(ellipse at 92% 92%, rgba(92, 190, 225, 0.92) 0%, transparent 42%),
+        linear-gradient(120deg, #4b9fc4 0%, #8d8bd0 50%, #e5a9c7 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+/* SKILLS NAVIGATION */
+.skills-page .skills-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.skills-page .skills-logo {
+    color: #e4faff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.skills-page .back-home {
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    padding: 10px 18px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.skills-page .back-home:hover {
+    background: #ffffff;
+    color: #315b85;
+}
+
+/* SKILLS HEADER */
+.skills-page .skills-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.skills-page .skills-small-title {
+    color: #e9fbff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.skills-page .skills-header h1 {
+    font-size: 45px;
+    margin: 12px 0;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(35, 55, 100, 0.3);
+}
+
+.skills-page .skills-header h1 span {
+    color: #fff0a8;
+}
+
+.skills-page .skills-header > p:last-child {
+    color: #ffffff;
+    font-size: 15px;
+    text-shadow: 0 1px 5px rgba(35, 55, 100, 0.5);
+}
+
+/* SKILLS GRID */
+.skills-page .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 280px));
+    justify-content: center;
+    gap: 20px;
+    max-width: 960px;
+    margin: auto;
+}
+
+/* CIRCULAR FLORAL CARDS */
+.skills-page .skill-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-width: 0;
+    padding: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    box-shadow: none;
+    overflow: hidden;
+    color: #ffffff;
+    isolation: isolate;
+    transition: transform 0.3s ease;
+}
+
+.skills-page .skill-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("images/skill-floral-frame.png");
+    background-size: 88%;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.skills-page .skill-card:hover {
+    transform: scale(1.04);
+}
+
+/* CARD CONTENT */
+.skills-page .skill-number {
+    position: absolute;
+    top: 27%;
+    right: 25%;
+    font-size: 11px;
+    color: #ffffff;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px #12345b;
+}
+
+.skills-page .skill-icon {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.skills-page .skill-card h2 {
+    font-size: 19px;
+    margin: 6px 0;
+    color: #ffffff;
+    text-shadow: 1px 2px 5px #12345b;
+}
+
+.skills-page .skill-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    max-width: 175px;
+    margin: 0;
+    color: #ffffff;
+    text-shadow: 1px 1px 4px #12345b;
+}
+
+/* BOTTOM MESSAGE */
+.skills-page .skills-note {
+    margin: 35px auto 15px;
+    padding: 15px 22px;
+    max-width: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    border: 1px dashed rgba(255, 255, 255, 0.8);
+    border-radius: 50px;
+    color: #ffffff;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.skills-page .skills-note p {
+    font-size: 13px;
+}
+
+/* SKILLS FOOTER */
+.skills-page .skills-footer {
+    position: static;
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    color: #ffffff;
+    font-size: 13px;
+    text-shadow: none;
+}
+
+/* CONTACT PAGE FOOTER */
+.contact-page .contact-footer {
+    position: static;
+    display: block;
+    width: 100%;
+    margin: 40px auto 0;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+@media (max-width: 750px) {
+    /* ABOUT PAGE */
+    .about-nav {
+        padding: 18px 5%;
+        gap: 12px;
+    }
+
+    .about-nav h2 {
+        font-size: 17px;
+    }
+
+    .about-hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .about-intro h1 {
+        font-size: 36px;
+    }
+
+    .about-photo {
+        width: 190px;
+        height: 220px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-wrapper {
+        width: 90%;
+    }
+
+    .education-list {
+        width: 95%;
+    }
+
+    .education-list .education-card {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .education-list .education-card img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .stitch-hobby-picture {
+        width: 85px;
+        height: 80px;
+    }
+
+    .stitch-award-picture {
+        width: 65px;
+        height: 65px;
+    }
+
+    /* SKILLS PAGE */
+    body.skills-page {
+        padding: 20px 4%;
+    }
+
+    .skills-page .skills-header h1 {
+        font-size: 36px;
+    }
+
+    .skills-page .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 230px));
+        gap: 14px;
+    }
+
+    .skills-page .skill-card {
+        padding: 19%;
+    }
+
+    .skills-page .skill-icon {
+        font-size: 22px;
+    }
+
+    .skills-page .skill-card h2 {
+        font-size: 16px;
+    }
+
+    .skills-page .skill-card p {
+        font-size: 11px;
+        max-width: 145px;
+    }
+
+    .skills-page .skill-number {
+        font-size: 9px;
+    }
+
+    .skills-page .skills-logo {
+        font-size: 12px;
+    }
+
+    .skills-page .back-home {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 600px) {
+   .welcome {
+        top: 3%;
+        right: 2%;
+        width: 46%;
+    }
+
+    .welcome h1 {
+        font-size: 16px;
+    }
+
+    .welcome p {
+        font-size: 10px;
+    }
+
+    .welcome span {
+        font-size: 9px;
+    }
+
+    footer {
+        font-size: 10px;
+        right: 8px;
+        bottom: 7px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-page .skills-grid {
+        grid-template-columns: minmax(0, 270px);
+    }
+
+    .skills-page .skills-header h1 {
+        font-size: 32px;
+    }
+
+    .skills-page .skills-note {
+        border-radius: 20px;
+        padding: 14px;
+    }
+}

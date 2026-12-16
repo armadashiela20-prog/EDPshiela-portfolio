@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiela's Portfolio 💙</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .portfolio-page {
+            min-height: 100vh;
+            padding: 35px 8%;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #c9edff, #b9caff, #d9c5ff);
+            color: #243d70;
+        }
+
+        .portfolio-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 45px;
+        }
+
+        .portfolio-nav h2 {
+            margin: 0;
+        }
+
+        .portfolio-nav a {
+            color: #51439a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .portfolio-nav a:hover {
+            color: #287dbb;
+        }
+
+        .portfolio-header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .portfolio-header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-header p {
+            color: #586f9e;
+        }
+
+        .portfolio-section {
+            margin-bottom: 55px;
+        }
+
+        .portfolio-section h2 {
+            margin-bottom: 22px;
+            color: #315b9c;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .project-card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, #f3fbff, #e8e1ff);
+            padding: 26px;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 24px;
+            box-shadow: 0 8px 22px rgba(40, 100, 170, 0.14);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            min-height: 270px;
+        }
+
+        .project-card::before {
+            content: "";
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            background: rgba(142, 212, 250, 0.25);
+            border-radius: 50%;
+            top: -35px;
+            right: -25px;
+            pointer-events: none;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 14px 28px rgba(81, 67, 154, 0.22);
+        }
+
+        .project-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 65px;
+            height: 65px;
+            background: #d9efff;
+            border-radius: 20px;
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .project-card h3 {
+            color: #315b9c;
+            font-size: 21px;
+            margin: 10px 0;
+        }
+
+        .project-card p {
+            color: #586f9e;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 22px;
+            flex-grow: 1;
+        }
+
+        .project-category {
+            display: inline-block;
+            width: fit-content;
+            color: #51439a;
+            background: #e4e7ff;
+            padding: 6px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .project-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .project-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #287dbb, #51439a);
+            color: white;
+            text-decoration: none;
+            padding: 11px 17px;
+            border-radius: 25px;
+            font-size: 12px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .project-button.source {
+            background: #ffffff;
+            color: #51439a;
+            border: 1px solid #a8b7e9;
+        }
+
+        .project-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 14px rgba(40, 100, 170, 0.25);
+        }
+
+        body.portfolio-page .portfolio-footer {
+            position: static !important;
+            display: block;
+            width: 100%;
+            clear: both;
+            text-align: center;
+            padding: 25px 10px;
+            margin-top: 45px;
+            color: #243d70;
+            background: transparent;
+        }
+
+        @media (max-width: 800px) {
+            .portfolio-page {
+                padding: 30px 5%;
+            }
+
+            .project-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 550px) {
+            .portfolio-page {
+                padding: 25px 5%;
+            }
+
+            .portfolio-nav {
+                font-size: 13px;
+            }
+
+            .portfolio-nav h2 {
+                font-size: 17px;
+            }
+
+            .portfolio-header h1 {
+                font-size: 30px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card {
+                min-height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body class="portfolio-page">
+
+    <nav class="portfolio-nav">
+        <h2>Shiela's Portfolio 💙</h2>
+        <a href="index.html">← Back to Bedroom</a>
+    </nav>
+
+    <header class="portfolio-header">
+        <h1>My Creative Works ✨</h1>
+        <p>A collection of my activities, projects, and learning experiences.</p>
+    </header>
+
+    <main>
+
+        <!-- SIR CLIFF'S IT24 ACTIVITIES -->
+        <section class="portfolio-section">
+            <h2>💻 IT24 Activities</h2>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <span class="project-icon">🌤️</span>
+                    <h3>Weather Forecast</h3>
+                    <p>A web application activity focused on displaying weather information.</p>
+                    <div class="project-buttons">
+                        <a class="project-button"
+                           href="https://armadashiela20-prog.github.io/it24a/weather-forecast.html"
+                           target="_blank" rel="noopener noreferrer">
+                            View Live Website ↗
+                        </a>
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/08-weather-forecast"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🌱</span>
+                    <h3>Test Branch</h3>
+                    <p>An introductory activity for practicing Git branches and version control.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/01-test-branch"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">📝</span>
+                    <h3>To-Do List</h3>
+                    <p>A task-list activity for practicing web application development.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/03-todolist"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🗺️</span>
+                    <h3>Leaflet</h3>
+                    <p>An activity exploring interactive maps using Leaflet.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/05-leaflet"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">📍</span>
+                    <h3>LeafletJS</h3>
+                    <p>A mapping activity using the Leaflet JavaScript library.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/05-leafletjs"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🌦️</span>
+                    <h3>Weather Map</h3>
+                    <p>A project combining weather information and interactive maps.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/06-weathermap"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🌍</span>
+                    <h3>Weather Map Project</h3>
+                    <p>An improved weather map activity from another project branch.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/it24a/tree/feature/09-weather-map"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🛍️</span>
+                    <span class="project-category">Business Website</span>
+                    <h3>Business Website Project</h3>
+                    <p>A website developed for a business as part of an IT24 activity, showcasing products and presenting the business online.</p>
+                    <div class="project-buttons">
+                        <a class="project-button"
+                           href="https://armadashiela20-prog.github.io/product/"
+                           target="_blank" rel="noopener noreferrer">
+                            View Live Website ↗
+                        </a>
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/product"
+                           target="_blank" rel="noopener noreferrer">
+                            View Source Code ↗
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- OTHER ACADEMIC PROJECTS -->
+        <section class="portfolio-section">
+            <h2>🎓 Other Academic Projects</h2>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <span class="project-icon">☕</span>
+                    <span class="project-category">Java Programming</span>
+                    <h3>Polymorphism and Abstraction</h3>
+                    <p>A Java activity demonstrating object-oriented programming concepts, including polymorphism and abstraction.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/ArmadaIT21A.1"
+                           target="_blank" rel="noopener noreferrer">
+                            View GitHub Repository ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🔢</span>
+                    <span class="project-category">Java Programming</span>
+                    <h3>Sorting Algorithms</h3>
+                    <p>A Java program implementing Bubble Sort, Selection Sort, and Insertion Sort to arrange numbers in ascending order.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/ArmadaIT20A"
+                           target="_blank" rel="noopener noreferrer">
+                            View GitHub Repository ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🔎</span>
+                    <span class="project-category">Java GUI Project</span>
+                    <h3>Campus Lost-and-Found Tracker</h3>
+                    <p>A Java Swing application designed to manage lost and found item records on campus.</p>
+                    <div class="project-buttons">
+                        <a class="project-button source"
+                           href="https://github.com/armadashiela20-prog/lost-and-found"
+                           target="_blank" rel="noopener noreferrer">
+                            View GitHub Repository ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-icon">🌐</span>
+                    <span class="project-category">Networking</span>
+                    <h3>Cisco Packet Tracer</h3>
+                    <p>A networking activity involving two-PC configuration, IP addressing, subnet masks, and connectivity testing.</p>
+                    <div class="project-buttons">
+                        <span class="project-category">Academic Activity</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="portfolio-footer">
+        Made with love by Shiela 💙
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
