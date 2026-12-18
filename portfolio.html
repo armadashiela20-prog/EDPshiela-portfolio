@@ -1,17 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shiela's Portfolio 💙</title>
+    <!-- CSS file para sa design sa portfolio page -->
     <link rel="stylesheet" href="styles.css">
 
+    <!-- CSS styles para sa layout, cards, buttons, ug responsive design -->
     <style>
+        /* Apilon ang padding ug border sa total size sa elements */
         * {
             box-sizing: border-box;
         }
 
+        /* Main design sa portfolio page */
         .portfolio-page {
             min-height: 100vh;
             padding: 35px 8%;
@@ -20,6 +23,7 @@
             color: #243d70;
         }
 
+        /* Navigation bar sa taas sa page */
         .portfolio-nav {
             display: flex;
             justify-content: space-between;
@@ -42,6 +46,7 @@
             color: #287dbb;
         }
 
+        /* Title ug short introduction sa portfolio */
         .portfolio-header {
             text-align: center;
             margin-bottom: 45px;
@@ -56,6 +61,7 @@
             color: #586f9e;
         }
 
+        /* Spacing sa every section sa projects */
         .portfolio-section {
             margin-bottom: 55px;
         }
@@ -65,12 +71,14 @@
             color: #315b9c;
         }
 
+        /* Grid layout para sa project cards */
         .project-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 22px;
         }
 
+        /* Design sa matag card nga nagpakita sa usa ka project */
         .project-card {
             position: relative;
             display: flex;
@@ -85,6 +93,7 @@
             min-height: 270px;
         }
 
+        /* Decorative circle sa card */
         .project-card::before {
             content: "";
             position: absolute;
@@ -97,11 +106,13 @@
             pointer-events: none;
         }
 
+        /* Effect kung i-hover ang project card */
         .project-card:hover {
             transform: translateY(-7px);
             box-shadow: 0 14px 28px rgba(81, 67, 154, 0.22);
         }
 
+        /* Icon nga naa sa ibabaw sa project card */
         .project-icon {
             display: inline-flex;
             align-items: center;
@@ -128,6 +139,7 @@
             flex-grow: 1;
         }
 
+        /* Label para mailhan ang category sa project */
         .project-category {
             display: inline-block;
             width: fit-content;
@@ -140,6 +152,7 @@
             margin: 5px 0;
         }
 
+        /* Layout sa mga buttons sulod sa card */
         .project-buttons {
             display: flex;
             flex-wrap: wrap;
@@ -147,6 +160,7 @@
             margin-top: auto;
         }
 
+        /* Common design sa project links/buttons */
         .project-button {
             display: inline-block;
             background: linear-gradient(135deg, #287dbb, #51439a);
@@ -159,6 +173,7 @@
             transition: 0.3s ease;
         }
 
+        /* Lahi nga style para sa source code button */
         .project-button.source {
             background: #ffffff;
             color: #51439a;
@@ -170,6 +185,7 @@
             box-shadow: 0 5px 14px rgba(40, 100, 170, 0.25);
         }
 
+        /* Footer sa ubos sa portfolio page */
         body.portfolio-page .portfolio-footer {
             position: static !important;
             display: block;
@@ -182,6 +198,7 @@
             background: transparent;
         }
 
+        /* Adjustments para sa tablet ug medium screen */
         @media (max-width: 800px) {
             .portfolio-page {
                 padding: 30px 5%;
@@ -192,6 +209,7 @@
             }
         }
 
+        /* Adjustments para mo-fit ang page sa mobile phone */
         @media (max-width: 550px) {
             .portfolio-page {
                 padding: 25px 5%;
@@ -222,22 +240,26 @@
 
 <body class="portfolio-page">
 
+    <!-- Navigation bar ug link pabalik sa bedroom landing page -->
     <nav class="portfolio-nav">
         <h2>Shiela's Portfolio 💙</h2>
         <a href="index.html">← Back to Bedroom</a>
     </nav>
 
+    <!-- Main heading ug introduction sa akong mga works -->
     <header class="portfolio-header">
         <h1>My Creative Works ✨</h1>
         <p>A collection of my activities, projects, and learning experiences.</p>
     </header>
 
+    <!-- Main content nga naglangkob sa akong mga projects -->
     <main>
 
-        <!-- SIR CLIFF'S IT24 ACTIVITIES -->
+        <!-- Section para sa mga activities sa IT24 -->
         <section class="portfolio-section">
             <h2>💻 IT24 Activities</h2>
 
+            <!-- Grid nga sudlanan sa project cards -->
             <div class="project-grid">
 
                 <div class="project-card">
@@ -358,7 +380,6 @@
             </div>
         </section>
 
-        <!-- OTHER ACADEMIC PROJECTS -->
         <section class="portfolio-section">
             <h2>🎓 Other Academic Projects</h2>
 
@@ -421,9 +442,11 @@
 
     </main>
 
+    <!-- Footer sa portfolio page -->
     <footer class="portfolio-footer">
         Made with love by Shiela 💙
     </footer>
+<!-- JavaScript file para sa functions sa website -->
 <script src="script.js"></script>
 </body>
 </html>
