@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,18 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me | Shiela's Portfolio</title>
 
+    <!-- CSS file para sa design -->
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Leaflet CSS -->
+    <!-- Leaflet CSS para sa interactive map -->
     <link rel="stylesheet"
           href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
           crossorigin="">
 
+    <!-- Mga style nga gigamit sa Contact page -->
     <style>
         * {
             box-sizing: border-box;
         }
 
+        /* Background ug general layout sa Contact page */
         body.contact-page {
             margin: 0;
             padding: 35px 7%;
@@ -29,6 +32,7 @@
             flex-direction: column;
         }
 
+        /* Navigation bar sa taas */
         .contact-nav {
             display: flex;
             justify-content: space-between;
@@ -46,6 +50,7 @@
             text-decoration: none;
         }
 
+        /* Title ug introduction sa Contact page */
         .contact-header {
             text-align: center;
             margin: 35px auto;
@@ -62,6 +67,7 @@
             line-height: 1.7;
         }
 
+        /* Style sa mga title sa section */
         .section-title {
             text-align: center;
             color: #315b9c;
@@ -69,6 +75,7 @@
             font-size: 28px;
         }
 
+        /* Main card nga nagkupot sa contact ug map */
         .contact-card {
             width: 100%;
             max-width: 1100px;
@@ -80,12 +87,14 @@
             box-shadow: 8px 10px 0 rgba(94, 120, 184, 0.15);
         }
 
+        /* Grid para sa social media accounts */
         .contact-grid {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 22px;
         }
 
+        /* Design sa matag social media card */
         .social-card {
             position: relative;
             min-height: 245px;
@@ -104,10 +113,12 @@
             overflow: hidden;
         }
 
+        /* Gamay nga lihok kung i-hover ang social media card */
         .social-card:hover {
             transform: translateY(-7px) rotate(-1deg);
         }
 
+        /* Lahi-lahi nga background color sa social media cards */
         .facebook-card {
             background: #dcefff;
         }
@@ -120,6 +131,7 @@
             background: #dff5f4;
         }
 
+        /* Size sa mga picture sa social media */
         .social-card img {
             width: 115px;
             height: 115px;
@@ -139,6 +151,7 @@
             overflow-wrap: anywhere;
         }
 
+        /* Button label sa matag social media card */
         .visit-label {
             display: inline-block;
             margin-top: 10px;
@@ -150,12 +163,14 @@
             font-weight: bold;
         }
 
+        /* Text ibabaw sa map */
         .map-note {
             color: #586f9e;
             line-height: 1.7;
             margin-bottom: 18px;
         }
 
+        /* Size ug border sa interactive map */
         #contact-map {
             position: relative;
             width: 100%;
@@ -166,6 +181,7 @@
             z-index: 1;
         }
 
+        /* Design sa information nga mugawas kung i-click ang map marker */
         .map-popup {
             font-family: 'Segoe UI', Arial, sans-serif;
             min-width: 180px;
@@ -199,6 +215,7 @@
             background: #287dbb;
         }
 
+        /* Footer sa ubos sa page */
         .contact-footer {
             position: static;
             width: 100%;
@@ -208,6 +225,7 @@
             color: #405d91;
         }
 
+        /* Adjustments para sa cellphone ug gagmay nga screen */
         @media (max-width: 750px) {
             body.contact-page {
                 padding: 22px 5%;
@@ -217,6 +235,7 @@
                 font-size: 31px;
             }
 
+            /* Ibutang sa usa ka column ang social media cards */
             .contact-grid {
                 grid-template-columns: 1fr;
             }
@@ -225,6 +244,7 @@
                 padding: 20px;
             }
 
+            /* Gamyan gamay ang map sa cellphone */
             #contact-map {
                 height: 420px;
             }
@@ -234,11 +254,13 @@
 
 <body class="contact-page">
 
+    <!-- Navigation ug link pabalik sa bedroom -->
     <nav class="contact-nav">
         <h2>Shiela's Portfolio 💙</h2>
         <a href="index.html">← Back to Bedroom</a>
     </nav>
 
+    <!-- Welcome message sa Contact page -->
     <header class="contact-header">
         <h1>Let's Connect!</h1>
         <p>
@@ -248,7 +270,7 @@
         </p>
     </header>
 
-    <!-- CONTACT INFORMATION -->
+    <!-- CONTACT INFORMATION: Akong social media accounts -->
     <section class="contact-card">
         <h2 class="section-title">My Contact Information</h2>
 
@@ -294,7 +316,7 @@
         </div>
     </section>
 
-    <!-- INTERACTIVE MAP -->
+    <!-- INTERACTIVE MAP: Mga lugar nga akong gipakita -->
     <section class="contact-card">
         <h2 class="section-title">Explore My  Places</h2>
 
@@ -306,21 +328,24 @@
             Residential markers show general areas only.
         </p>
 
+        <!-- Dinhi makita ang interactive map -->
         <div id="contact-map"
              aria-label="Interactive map of Bukidnon locations">
         </div>
     </section>
 
+    <!-- Footer sa Contact page -->
     <footer class="contact-footer">
         Made with love by Shiela 💙
     </footer>
 
-    <!-- LEAFLET LIBRARY -->
+    <!-- Leaflet library para mugana ang map -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
             crossorigin=""></script>
 
-    <!-- YOUR JAVASCRIPT -->
+    <!-- JavaScript file nga nagkupot sa map functions -->
     <script src="script.js"></script>
 
 </body>
 </html>
+```
