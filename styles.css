@@ -1,6 +1,4 @@
-/* =================================
-   GENERAL SETTINGS
-================================= */
+/* whole settings sa website */
 * {
     margin: 0;
     padding: 0;
@@ -12,9 +10,7 @@ body {
     background: #c5e4f2;
 }
 
-/* =================================
-   BEDROOM BACKGROUND
-================================= */
+/* Background sa bedroom landing page */
 .bedroom {
     position: relative;
     width: 100%;
@@ -28,7 +24,7 @@ body {
     overflow: hidden;
 }
 
-/* WELCOME MESSAGE */
+/* Welcome message sa bedroom page */
 .welcome {
     position: absolute;
     top: 4%;
@@ -57,7 +53,7 @@ body {
 }
 
 
-/* CLICKABLE WALL PORTRAIT - ABOUT ME */
+/* Part sa picture nga ma-click para ma-open ang About Me page */
 .portrait-link {
     position: absolute;
     top: 2.2%;
@@ -81,7 +77,7 @@ body {
     outline: 4px solid #ffffff;
 }
 
-/* CLICKABLE BOOK - PORTFOLIO */
+/* Part sa book nga ma-click para ma-open ang Portfolio page */
 .book-link {
     position: absolute;
     top: 46%;
@@ -104,7 +100,7 @@ body {
     outline: 3px solid white;
 }
 
-/* CLICKABLE LAMP - CONTACT */
+/* Part sa lamp nga ma-click para ma-open ang Contact page */
 .lamp-link {
     position: absolute;
     top: 37%;
@@ -127,7 +123,7 @@ body {
     outline: 3px solid white;
 }
 
-/* CLICKABLE STITCH ON BED - SKILLS */
+/* Part ni Stitch nga ma-click para ma-open ang Skills page */
 .stitch-skills-link {
     position: absolute;
     top: 41%;
@@ -151,7 +147,7 @@ body {
     outline: 3px solid white;
 }
 
-/* BEDROOM FOOTER */
+/* Footer sa bedroom page */
 .bedroom footer {
     position: absolute;
     bottom: 12px;
@@ -161,9 +157,7 @@ body {
     text-shadow: 0 1px 5px white;
 }
 
-/* =================================
-   ABOUT ME PAGE - STITCH THEME
-================================= */
+/* Design sa About Me page nga naay Stitch theme */
 .about-page {
     min-height: 100vh;
     padding: 0;
@@ -172,7 +166,7 @@ body {
     font-family: 'Segoe UI', Arial, sans-serif;
 }
 
-/* NAVIGATION */
+/* Navigation links sa page */
 .about-nav {
     display: flex;
     justify-content: space-between;
@@ -193,14 +187,14 @@ body {
     font-weight: bold;
 }
 
-/* MAIN CONTAINER */
+/* Main nga sulod sa About Me page */
 .about-wrapper {
     width: 85%;
     max-width: 1100px;
     margin: 40px auto;
 }
 
-/* INTRODUCTION */
+/* Introduction section sa About Me */
 .about-hero {
     display: flex;
     align-items: center;
@@ -253,7 +247,7 @@ body {
     transform: translateY(-3px);
 }
 
-/* PROFILE PHOTO */
+/* Design sa profile picture */
 .about-photo {
     width: 240px;
     height: 280px;
@@ -270,7 +264,7 @@ body {
     border-radius: 19px;
 }
 
-/* SECTIONS */
+/* Mga section sulod sa About Me page */
 .about-section {
     margin-top: 55px;
 }
@@ -287,7 +281,7 @@ body {
     margin-bottom: 22px;
 }
 
-/* INFORMATION CARDS */
+/* Design sa mga information card */
 .about-card {
     background: linear-gradient(135deg, #effaff, #e8e1ff);
     padding: 25px;
@@ -307,7 +301,7 @@ body {
     margin-bottom: 12px;
 }
 
-/* EDUCATION */
+/* Educational background section */
 .education-card,
 .achievement-card {
     display: flex;
@@ -327,7 +321,7 @@ body {
     margin-bottom: 8px;
 }
 
-/* COMPACT EDUCATION CARDS */
+/* Pag-adjust sa size ug spacing sa education cards */
 .education-list {
     display: flex;
     flex-direction: column;
@@ -369,7 +363,7 @@ body {
     margin: 4px 0 0;
 }
 
-/* SKILLS AND HOBBIES ON ABOUT PAGE */
+/* Skills ug hobbies nga makita sa About Me page */
 .about-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -386,7 +380,7 @@ body {
     margin-bottom: 8px;
 }
 
-/* HOBBY STITCH PICTURES */
+/* Size ug position sa Stitch pictures sa hobbies */
 .stitch-hobby-picture {
     width: 110px;
     height: 100px;
@@ -395,7 +389,7 @@ body {
     margin: 0 auto 10px;
 }
 
-/* ACHIEVEMENT PICTURE */
+/* Size sa picture para sa achievements */
 .stitch-award-picture {
     width: 90px;
     height: 90px;
@@ -407,7 +401,7 @@ body {
     align-items: center;
 }
 
-/* PERSONAL GOAL */
+/* Section para sa personal goals */
 .goal-section {
     margin-top: 55px;
     padding: 40px;
@@ -431,7 +425,7 @@ body {
     margin-top: 20px;
 }
 
-/* ABOUT PAGE FOOTER */
+/* Footer sa About Me page */
 .about-footer {
     position: static;
     margin-top: 60px;
@@ -443,9 +437,7 @@ body {
     text-shadow: none;
 }
 
-/* =================================
-   SKILLS PAGE - FOUR-COLOR STITCH THEME
-================================= */
+/* Design sa Skills page nga gamit ang upat ka Stitch theme colors */
 body.skills-page {
     margin: 0;
     padding: 25px 4%;
@@ -461,7 +453,7 @@ body.skills-page {
     color: #ffffff;
 }
 
-/* SKILLS NAVIGATION */
+/* Navigation sa Skills page */
 .skills-page .skills-nav {
     display: flex;
     justify-content: space-between;
@@ -490,7 +482,7 @@ body.skills-page {
     color: #315b85;
 }
 
-/* SKILLS HEADER */
+/* Title ug introduction sa Skills page */
 .skills-page .skills-header {
     text-align: center;
     margin-bottom: 35px;
@@ -520,7 +512,7 @@ body.skills-page {
     text-shadow: 0 1px 5px rgba(35, 55, 100, 0.5);
 }
 
-/* SKILLS GRID */
+/* Layout sa mga skills card */
 .skills-page .skills-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 280px));
@@ -530,7 +522,7 @@ body.skills-page {
     margin: auto;
 }
 
-/* CIRCULAR FLORAL CARDS */
+/* Circular cards nga naay floral frame */
 .skills-page .skill-card {
     position: relative;
     width: 100%;
@@ -568,7 +560,7 @@ body.skills-page {
     transform: scale(1.04);
 }
 
-/* CARD CONTENT */
+/* Sulod sa matag skills card */
 .skills-page .skill-number {
     position: absolute;
     top: 27%;
@@ -600,7 +592,7 @@ body.skills-page {
     text-shadow: 1px 1px 4px #12345b;
 }
 
-/* BOTTOM MESSAGE */
+/* Message nga makita sa ubos sa Skills page */
 .skills-page .skills-note {
     margin: 35px auto 15px;
     padding: 15px 22px;
@@ -620,7 +612,7 @@ body.skills-page {
     font-size: 13px;
 }
 
-/* SKILLS FOOTER */
+/* Footer sa Skills page */
 .skills-page .skills-footer {
     position: static;
     text-align: center;
@@ -631,7 +623,7 @@ body.skills-page {
     text-shadow: none;
 }
 
-/* CONTACT PAGE FOOTER */
+/* Footer sa Contact page */
 .contact-page .contact-footer {
     position: static;
     display: block;
@@ -641,11 +633,9 @@ body.skills-page {
     text-align: center;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+/* Responsive design para mo-adjust ang website sa lain-laing screen size */
 @media (max-width: 750px) {
-    /* ABOUT PAGE */
+    /* Adjustments para sa About Me page sa gamay nga screen */
     .about-nav {
         padding: 18px 5%;
         gap: 12px;
@@ -702,7 +692,7 @@ body.skills-page {
         height: 65px;
     }
 
-    /* SKILLS PAGE */
+    /* Adjustments para sa Skills page sa gamay nga screen */
     body.skills-page {
         padding: 20px 4%;
     }
