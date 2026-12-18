@@ -1,28 +1,34 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
+    // Kini nga message mogawas kung ready na ang website.
     console.log("Portfolio website is ready!");
 
     // ===================================
     // CLICKABLE BEDROOM OBJECTS
+    // Mga objects sa bedroom nga pwede i-click.
     // ===================================
 
+    // Pangitaon ang clickable portrait, book, ug lamp.
     const portrait = document.querySelector(".portrait-link");
     const book = document.querySelector(".book-link");
     const lamp = document.querySelector(".lamp-link");
 
+    // Kung i-click ang portrait, mo-display og message sa console.
     if (portrait) {
         portrait.addEventListener("click", function () {
             console.log("Opening About Me page...");
         });
     }
 
+    // Kung i-click ang book, mo-display og message sa console.
     if (book) {
         book.addEventListener("click", function () {
             console.log("Opening Portfolio page...");
         });
     }
 
+    // Kung i-click ang lamp, mo-display og message sa console.
     if (lamp) {
         lamp.addEventListener("click", function () {
             console.log("Opening Contact page...");
@@ -31,14 +37,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // ===================================
     // CONTACT PAGE INTERACTIVE MAP
+    // Para sa interactive map sa Contact page.
     // ===================================
 
+    // Pangitaon ang map container gamit ang ID nga contact-map.
     const mapElement = document.getElementById("contact-map");
 
+    // Kung walay map container, ihunong ang map script.
     if (!mapElement) {
         return;
     }
 
+    // I-check kung na-load ba ang Leaflet library.
     if (typeof L === "undefined") {
         console.error("Leaflet library was not loaded.");
         mapElement.innerHTML =
@@ -47,12 +57,14 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // CREATE MAP
+    // Maghimo og map gamit ang Leaflet.
     const contactMap = L.map("contact-map", {
         zoomControl: true,
         scrollWheelZoom: true
     });
 
     // OPENSTREETMAP LAYER
+    // Magbutang og OpenStreetMap tiles para makita ang mapa.
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19,
         attribution: '&copy; OpenStreetMap contributors'
@@ -60,6 +72,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // ===================================
     // TEN LOCATIONS
+    // Listahan sa napulo ka locations ug ilang coordinates.
     // ===================================
 
     const locations = [
@@ -127,37 +140,47 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // ===================================
     // CREATE CLICKABLE BLUE MARKERS
+    // Maghimo og markers para sa matag location.
     // ===================================
 
+    // I-group ang tanang markers aron dali ma-manage.
     const markerGroup = L.featureGroup().addTo(contactMap);
 
+    // Loop nga mo-process sa matag location sa list.
     locations.forEach(function (place) {
 
+        // Maghimo og Google Maps search link para sa location.
         const googleMapsLink =
             "https://www.google.com/maps/search/?api=1&query=" +
             encodeURIComponent(place.search);
 
         // CREATE POPUP CONTENT
+        // Maghimo og popup nga adunay name, address, ug link.
         const popupContent = document.createElement("div");
         popupContent.className = "map-popup";
 
+        // Ibutang ang pangalan sa location.
         const title = document.createElement("h3");
         title.textContent = place.name;
 
+        // Ibutang ang address sa location.
         const address = document.createElement("p");
         address.textContent = place.address;
 
+        // Maghimo og link nga mo-open sa Google Maps.
         const link = document.createElement("a");
         link.href = googleMapsLink;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         link.textContent = "View on Google Maps";
 
+        // Idugang ang title, address, ug link sa popup.
         popupContent.appendChild(title);
         popupContent.appendChild(address);
         popupContent.appendChild(link);
 
         // CREATE MARKER
+        // Maghimo og marker gamit ang coordinates sa location.
         const marker = L.marker(place.coords, {
             interactive: true,
             keyboard: true,
@@ -166,19 +189,22 @@ document.addEventListener("DOMContentLoaded", function () {
             alt: place.name
         });
 
+        // Idugang ang marker sa map.
         marker.addTo(markerGroup);
 
         // ATTACH POPUP TO MARKER
+        // I-connect ang popup content sa marker.
         marker.bindPopup(popupContent, {
             closeButton: true,
             autoClose: true,
             closeOnClick: false
         });
 
-        // SHOW LOCATION NAME WHEN HOVERING
+        // Ipakita ang pangalan sa location kung i-hover ang marker.
         marker.bindTooltip(place.name);
 
         // OPEN POPUP WHEN MARKER IS CLICKED
+        // Kung i-click ang marker, mo-open ang iyang popup.
         marker.on("click", function () {
             marker.openPopup();
             console.log("Selected location: " + place.name);
@@ -188,6 +214,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // ===================================
     // DISPLAY ALL TEN LOCATIONS
+    // I-adjust ang map view aron makita ang tanang markers.
     // ===================================
 
     if (locations.length > 0) {
@@ -198,10 +225,12 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // FIX MAP DISPLAY
+    // I-refresh ang map size aron sakto ang display.
     setTimeout(function () {
         contactMap.invalidateSize();
     }, 300);
 
+    // Confirmation message kung na-load na ang tanang markers.
     console.log("All ten clickable map markers loaded!");
 
 });
